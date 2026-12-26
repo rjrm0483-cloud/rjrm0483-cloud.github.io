@@ -1,0 +1,11 @@
+# Nunca subir: archivos con claves o contraseñas
+.env
+.env.*
+!.env.example
+**/.claude/settings.local.json
+client_secret*.json
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
